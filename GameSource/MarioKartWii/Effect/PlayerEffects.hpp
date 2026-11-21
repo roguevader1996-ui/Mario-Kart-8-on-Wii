@@ -6,7 +6,7 @@
 
 namespace Effects {
 class Player {
-public:
+   public:
     struct Color : nw4r::ut::Color {
         Color(int r, int g, int b, int a); //806ae36c
         Color(); //8068e844
@@ -20,8 +20,6 @@ public:
     explicit Player(Kart::Player* kartPlayer); //8068df98
     virtual ~Player(); //8068e888 vtable 808c1f64
 
-
-
     void Init(); //8068e9a8
     void Reset(); //8068ea58
     void LoadEffects(); //8068f044 4932 lines long
@@ -30,7 +28,6 @@ public:
     void UpdateValues(); //80693e94 position, scale, speed, collision, matrixes are all stored/calc'd
 
     void UpdateNonItemEffects(); //80695ba8
-
 
     void CreateAndUpdateEffectsByIdx(EGG::Effect** effectsArray, u32 firstEffectIndex, u32 lastEffectIndex,
         const Mtx34& playerMat2, const Vec3& wheelPos, bool updateScale); //806975d4
@@ -41,15 +38,12 @@ public:
         const Mtx34& playerMat2, const Vec3& wheelPos, bool updateScale); //80697788
     void KillEffectsByIdx(EGG::Effect** effectsArray, u32 firstEffectIndex, u32 lastEffectIndex);
 
-
-
     void FollowFadeEffectsByIdxVelocity(EGG::Effect** effectsArray, u32 firstEffectIndex, u32 lastEffectIndex, u32 _7ecIdx); //806a1b68
     void CreateAndUpdateEffectsByIdxVelocity(EGG::Effect** effectsArray, u32 firstEffectIndex, u32 lastEffectIndex, u32 _7ecIdx); //806a19d8
     void UpdateKartEffects(); //80698028
     void UpdateBikeEffects(); //80698f70
 
     void UpdateVehicleEffects(); //80697ffc
-
 
     void UpdateFromWheelCollision(u16 wheelIdx, KCLBitfield kclBitfield, u32 kclFlag); //806a0fdc
     void UpdateFromKartCollision(u16 kartHitboxIdx, KCLBitfield kclBitfield, u32 kclFlag); //806a1660
@@ -295,7 +289,6 @@ public:
     Color class_0x1e4[2];
     Color class_0x1ec[1];
 
-
     EGG::Effect* rk_raceEffects[92]; //0x1f0 use enum
 
     bool hasLoaded_1[0x38c - 0x360]; //0x360 check from crash to hitA
@@ -394,4 +387,3 @@ public:
 // size_assert(Player, 0xae8);
 #endif
 }//namespace Effects
-

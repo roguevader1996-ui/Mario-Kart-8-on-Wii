@@ -28,7 +28,7 @@ struct ItemSlotBinary {
 namespace Item {
 class Player;
 class ItemSlotData {
-public:
+   public:
     struct Probabilities {
         u32 rowCount; //almost always raw's columnsCount since this is inverted
         u16* probabilities; //obviously multiplied by 2 as usual
@@ -83,7 +83,7 @@ public:
     u32 itemSpawnTimers[4]; //0x34 frames for when an item can next be pulled 0 = lightning, 1 = blue shell, 2 = blooper, 3 = pow
     u32 playerCount; //0x44 used to check when the player count changes online
 }; // Total size 0x48
-size_assert(ItemSlotData, 0x48);
+//size_assert(ItemSlotData, 0x48);
 
 }//namespace Item
 

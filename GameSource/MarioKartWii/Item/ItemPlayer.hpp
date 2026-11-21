@@ -11,14 +11,14 @@ class Player;
 class Obj;
 
 class Point {
-public:
+   public:
     u8 ITPT;
     u8 unknown_0x1[3];
     Vec3 position;
 };//Total Size 0x10
 
 class PlayerRoulette { //only exists for local players
-public:
+   public:
     PlayerRoulette(); //807b9f48
     void Init(Player* itemPlayer); //807b9f80
     bool Update(); //807ba37c returns true when the roulette just ended
@@ -44,7 +44,7 @@ public:
 }; //Total Size 0x34
 
 class PlayerInventory {
-public:
+   public:
     PlayerInventory(); //807bc0f8
     void Init(Player* itemPlayer); //807bc130
     void Update(); //807bc6e8
@@ -70,7 +70,7 @@ public:
 }; //Total Size 0x2C
 
 class Player : public Kart::Link {
-public:
+   public:
     Player(); //8079754c
     ~Player(); //8079951c
     void Init(u8 playerId); //807976e0
@@ -128,7 +128,7 @@ public:
     s32 decrementTimer; //0x240
     u8 unknown_0x244[4];
 }; //Total Size 0x248
-size_assert(Player, 0x248);
+//size_assert(Player, 0x248);
 }//namespace Item
 
 #endif

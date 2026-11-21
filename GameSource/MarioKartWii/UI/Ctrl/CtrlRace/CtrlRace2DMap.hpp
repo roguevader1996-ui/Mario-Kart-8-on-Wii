@@ -67,6 +67,6 @@ class CtrlRace2DMap : public CtrlRaceBase { //has children controls such as star
     CtrlRace2DMapCharacter* characters; //0x19c size playerCount
     CtrlRace2DMapBossObj* boosObjs; //0x1a0
 }; //0x1a4
-// size_assert(CtrlRace2DMap, 0x1a4);
+//size_assert(CtrlRace2DMap, 0x1a4);
 
 #endif

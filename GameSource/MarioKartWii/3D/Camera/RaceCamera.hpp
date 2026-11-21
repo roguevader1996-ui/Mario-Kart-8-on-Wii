@@ -12,8 +12,6 @@ Contributors:
 #include <MarioKartWii/3D/Camera/CameraBinaries.hpp>
 #include <MarioKartWii/3D/Camera/Camera.hpp>
 
-
-
 namespace Kart {
 class Player;
 }
@@ -21,7 +19,6 @@ class Player;
 class AutoCameraMover {
     AutoCameraMover(GameCamera& camera); //805a9c04
     virtual ~AutoCameraMover(); //805A0660 vtable 808b6e20
-
 
     GameCamera& camera; //0x4
     u32 unknown_0x8;
@@ -119,9 +116,6 @@ class AutoCameraMoverRace : public AutoCameraMover { //CameraMover?
     u8 unknown_0x200[0x200 - 0x1b8]; //0x1b8
 }; //0x200
 
-
-
-
 //805a224c rearview camera
 class RaceCamera : public GameCamera {
 public:
@@ -145,8 +139,6 @@ public:
     void OnExplosion(); //805a4dec
 
     void ResetAddedFov(); //805a4ddc
-
-
 
     u8 playerId; //0x9c
     u8 padding[3];
@@ -210,10 +202,7 @@ public:
     static bool CheckBitfield1(const Kart::Player& kartPlayer, u32 bitfieldToCheck); //805a3050 returns true if bitfield 1 has one of args' bit set
     static bool CheckBitfield0(const Kart::Player& kartPlayer, u32 bitfieldToCheck); //805a3314 returns true if bitfield 1 has one of args' bit set
 }; //0x348
-// size_assert(RaceCamera, 0x348);
-
-
-
+//size_assert(RaceCamera, 0x348);
 
 extern u32 screenCount; //808b4be8
 
