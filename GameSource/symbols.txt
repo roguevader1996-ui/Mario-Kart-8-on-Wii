@@ -1871,6 +1871,13 @@ TimerToTextInfo__FRC5TimerRQ24Text4Info = 0x808608e4
 KartStatusEnd2 = 0x807EB6E4
 KartStatusEnd3 = 0x807EB9D0
 
+#One Lap Music
+Calc__Q25Audio7RaceMgrFv = 0x80710ca0
+
+#Blue Shell Cooldown
+PlayGlobalItemSound = 0x807a2f00
+ResetBlueShellTimer__Q24Item12ItemSlotDataFv = 0x807bb9c8
+
 #Boo Additions
 sInstance__Q27Effects3Mgr = 0x809c21d0
 KillEffects__Q27Effects6PlayerFb = 0x806958f4
@@ -1909,6 +1916,3 @@ calcPow__Q24Kart8MovementFv = 0x805810a8
 LoseItemFromDmg__Q24Item15PlayerInventoryFv = 0x807bc610
 HasCamera__Q24Kart4LinkCFv = 0x80590de0
 GetScreenIdx__Q24Kart4LinkCFv = 0x80590e04
-
-#One Lap Music
-Calc__Q25Audio7RaceMgrFv = 0x80710ca0
