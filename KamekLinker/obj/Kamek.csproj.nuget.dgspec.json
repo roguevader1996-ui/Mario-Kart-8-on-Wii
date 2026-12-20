@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Modding\\Coding\\Kamek\\Common\\KamekLinker\\Kamek.csproj": {}
+    "D:\\LouiVella-Pulsar\\KamekLinker\\Kamek.csproj": {}
   },
   "projects": {
-    "C:\\Modding\\Coding\\Kamek\\Common\\KamekLinker\\Kamek.csproj": {
+    "D:\\LouiVella-Pulsar\\KamekLinker\\Kamek.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Modding\\Coding\\Kamek\\Common\\KamekLinker\\Kamek.csproj",
+        "projectUniqueName": "D:\\LouiVella-Pulsar\\KamekLinker\\Kamek.csproj",
         "projectName": "Kamek",
-        "projectPath": "C:\\Modding\\Coding\\Kamek\\Common\\KamekLinker\\Kamek.csproj",
-        "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
-        "outputPath": "C:\\Modding\\Coding\\Kamek\\Common\\KamekLinker\\obj\\",
+        "projectPath": "D:\\LouiVella-Pulsar\\KamekLinker\\Kamek.csproj",
+        "packagesPath": "C:\\Users\\luca9\\.nuget\\packages\\",
+        "outputPath": "D:\\LouiVella-Pulsar\\KamekLinker\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\luca9\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -43,7 +43,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -52,7 +53,7 @@
             "Microsoft.NET.ILLink.Tasks": {
               "suppressParent": "All",
               "target": "Package",
-              "version": "[8.0.10, )",
+              "version": "[8.0.18, )",
               "autoReferenced": true
             }
           },
@@ -72,7 +73,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
