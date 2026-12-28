@@ -1868,8 +1868,21 @@ GetItemIconPaneName__F6ItemIdUi = 0x80860af0
 TimerToTextInfo__FRC5TimerRQ24Text4Info = 0x808608e4
 
 #IKW Features
-KartStatusEnd2 = 0x807EB6E4
-KartStatusEnd3 = 0x807EB9D0
+CharacterMinimapIconRotationEnd= 0x807EB6E0
+KartStatusEnd = 0x807EB9D0
+ItemsOnMinimapSymbol1= 0x808d3900
+ItemsOnMinimapSymbol2= 0x808A9477
+ItemsOnMinimapSymbol3= 0x808A9482
+ItemsOnMinimapSymbol4= 0x808A9491
+ItemsOnMinimapSymbol5= 0x808AA007
+ItemsOnMinimapSymbol6= 0x8063D9C0
+ItemsOnMinimapSymbol7= 0x808AF7C0
+ItemsOnMinimapSymbol8= 0x808A5820
+ItemsOnMinimapSymbol9= 0x808AA7C8
+ItemsOnMinimapEnd= 0x807ea6e4
+ItemsOnMinimapEnd2= 0x807eacac
+ItemsOnMinimapEnd3= 0x807ea6e4
+ItemsOnMinimapEnd4= 0x807eacac
 
 #One Lap Music
 Calc__Q25Audio7RaceMgrFv = 0x80710ca0
