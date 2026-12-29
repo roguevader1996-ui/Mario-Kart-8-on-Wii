@@ -2,13 +2,9 @@
 
 namespace Pulsar {
 namespace Race {
-	
-kmWrite32(0x807BB8EC, 0x60000000); // Accurate Item Roulette v2 [Ro]
 
 kmWrite32(0x80568778, 0x60000000); // Getting hit by Star/Cow/CM Car/rMC Piranha Plant doesn't drop your item
 kmWrite32(0x80569084, 0x60000000); // Getting hit by Bullet Bill doesn't drop your item
-
-kmWrite32(0x80856a28, 0x48000050); // Allow pausing before the race starts [Sponge]
 
 //Item Damage Type Modifier [CLF78, Skullface, Supastarrio] https://mariokartwii.com/showthread.php?tid=1638
 kmWrite32(0x805731CC, 0x38600002); // Bob-Omb Explosion knockback [Skullface]
@@ -49,6 +45,22 @@ asmFunc AntiWiper() {
 }
 kmCall(0x800CB6C0, AntiWiper);
 kmWrite32(0x80526660, 0x38000001);  // Credits to Ro for the last line.
+
+// Ultra UnCut - ported from Insane Kart Wii (https://github.com/insanekartwii/Insane-Kart-Wii)
+// Original cheat code by MrBean35000vr and Chadderz
+asmFunc UltraUncut() {
+    ASM(
+  lbz       r3, 0x1C(r29);
+  cmplwi    r3, 0x1;
+  ble+      loc_0x10;
+  mr        r0, r30;
+loc_0x10:
+  cmplw     r30, r0;
+  blr;
+    )
+}
+
+kmCall(0x8053511C, UltraUncut);
 
 }//namespace Race
 }//namespace Pulsar
