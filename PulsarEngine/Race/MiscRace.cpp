@@ -138,7 +138,19 @@ const char* ChangeItemWindowPane(ItemId id, u32 itemCount) {
         else if (itemCount == 3) paneName = "feather_3";
         else paneName = "feather";
     }
-    else if (id == THUNDER_CLOUD && megaTC) paneName = "megaTC";
+    else if (id == BOO) {
+        paneName = "boo"; //this is custom to you
+    }
+    else if (id == TRIPLE_FIB) {
+        paneName = "dummybox_3"; //this is custom to you
+    }
+    else if (id == FIRE_FLOWER) {
+        paneName = "fireflower"; //this is custom to you
+    }
+    else if (id == BOOMERANG) {
+        paneName = "boomerang"; //this is custom to you
+    }
+    else if (id == THUNDER_CLOUD && megaTC && RKNet::Controller::sInstance->roomType != RKNet::ROOMTYPE_VS_WW) paneName = "megaTC";
     else paneName = GetItemIconPaneName(id, itemCount);
     return paneName;
 }

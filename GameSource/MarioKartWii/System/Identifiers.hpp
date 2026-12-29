@@ -92,7 +92,6 @@ enum CharacterId {
     CHARACTER_NONE = -1
 };
 
-
 enum ItemObjId {
     OBJ_GREEN_SHELL = 0x0,
     OBJ_RED_SHELL = 0x1,
@@ -110,7 +109,12 @@ enum ItemObjId {
     OBJ_THUNDER_CLOUD = 0xE,
     OBJ_BULLET_BILL = 0xD,
     OBJ_NONE = 0x10,
-	OBJ_BOO = 0x11
+	OBJ_BOO = 0x11,
+    OBJ_FEATHER = 0x12,
+    OBJ_SHROOM_STAR = 0x13,
+    OBJ_FIRE_FLOWER = 0x14,  // custom: never spawns a game Obj, the fireballs are Extensions/ItemExpansion/FireFlower.cpp's
+    OBJ_BOOMERANG = 0x15,    // custom: never spawns a game Obj, the boomerangs are Extensions/ItemExpansion/Boomerang.cpp's
+    OBJ_MAX = 0x16
 };
 
 enum ItemId {
@@ -134,9 +138,17 @@ enum ItemId {
     TRIPLE_RED_SHELL = 0x11,
     TRIPLE_BANANA = 0x12,
     UNKNOWN_0x13 = 0x13,
-    ITEM_NONE = 0x14
+    ITEM_NONE = 0x14,
+    BOO = 0x15,
+    FEATHER = 0x16,
+    TRIPLE_FIB = 0x17,
+    SHROOM_STAR = 0x18,
+    GREEN_SHELL_MUSHROOM = 0x19,
+    BOBOMB_MUSHROOM = 0x1A,
+    FIRE_FLOWER = 0x1B,          //Extensions/ItemExpansion/FireFlower.cpp
+    BOOMERANG = 0x1C,            //Extensions/ItemExpansion/Boomerang.cpp
+    ITEM_MAX = 0x1D
 };
-
 
 enum CourseId {
     COURSEID_NONE = -1,
@@ -845,7 +857,6 @@ enum SoundIDs {
     SOUND_ID_rDS_F                          = 0xB0,
     SOUND_ID_rWS                            = 0xA9,
     SOUND_ID_rWS_F                          = 0xAA,
-
 
     SOUND_ID_rDH                            = 0xB1,
     SOUND_ID_rDH_F                          = 0xB2,
